@@ -63,6 +63,11 @@ const manifest = withSidePanel({
     },
     {
       matches: ['http://*/*', 'https://*/*', '<all_urls>'],
+      js: ['content-main/wppconnect-wa.js', 'content-main/index.iife.js'],
+      world: 'MAIN',
+    },
+    {
+      matches: ['http://*/*', 'https://*/*', '<all_urls>'],
       js: ['content-ui/index.iife.js'],
     },
     {

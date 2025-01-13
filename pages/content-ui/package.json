@@ -28,10 +28,11 @@
     "@extension/ui": "workspace:*"
   },
   "devDependencies": {
+    "@extension/hmr": "workspace:*",
     "@extension/tailwindcss-config": "workspace:*",
     "@extension/tsconfig": "workspace:*",
-    "@extension/hmr": "workspace:*",
     "@extension/vite-config": "workspace:*",
+    "@wppconnect/wa-js": "^3.16.0",
     "concurrently": "^9.0.1",
     "cross-env": "^7.0.3"
   }
