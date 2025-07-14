@@ -32,7 +32,7 @@
     "@extension/tailwindcss-config": "workspace:*",
     "@extension/tsconfig": "workspace:*",
     "@extension/vite-config": "workspace:*",
-    "@wppconnect/wa-js": "^3.16.0",
+    "@wppconnect/wa-js": "^3.17.7",
     "concurrently": "^9.0.1",
     "cross-env": "^7.0.3"
   }
